@@ -24,10 +24,13 @@ npm run dev
 
 Open the local URL Vite prints (usually http://localhost:5173).
 
-**Map vs Slideshow:** use the **Map / Slideshow** toggle at the top center, or open with a query:
+**Map / Slideshow / Health:** use the toggle at the top center, or open with a query:
 
 - Map (default): `/?view=map`
 - Plain slideshow of the same chapters: `/?view=slideshow`
+- Election-health choropleth + help/stories/leads: `/?view=health`
+
+Health view uses draft weighted scores from municipal levers (`content/election-health.json`) and overlays sourced leads from the October 2026 Selections lead map (`content/sim-leads.json`, source: https://erik.quest/sim-lead-map-2026-10.html).
 
 ```bash
 npm run build    # production bundle in dist/
@@ -44,6 +47,8 @@ Story data lives in plain JSON (no database):
 | `content/stories.json` | Guided narratives |
 | `content/nodes.json` | Chapter beats (sidebar copy, links, camera hints) |
 | `content/media.json` | Videos, PDFs, downloads |
+| `content/election-health.json` | Slim county/municipality health scores + completed stories |
+| `content/sim-leads.json` | Slim SIM lead map (Oct 2026) — counties, tiers, sources |
 | `content/schema.md` | Field guide |
 
 Public PDFs/text: put files under `public/media/` and set `media.src` to `/media/your-file.pdf`.
