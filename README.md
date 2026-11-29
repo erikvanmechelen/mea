@@ -33,9 +33,13 @@ Open the local URL Vite prints (usually http://localhost:5173).
 Health view uses draft weighted scores from municipal levers (`content/election-health.json`) and overlays sourced leads from the October 2026 Selections lead map (`content/sim-leads.json`, source: https://erik.quest/sim-lead-map-2026-10.html).
 
 ```bash
-npm run build    # production bundle in dist/
-npm run preview  # serve the build locally
+npm run build         # production bundle in dist/ (base: /)
+npm run build:mea     # same with base /mea/ for erik.quest/mea/
+BASE_PATH=/path/ npm run build   # custom subpath
+npm run preview       # serve the build locally
 ```
+
+Static hosting: upload `dist/` (or the Project store package under `media/erik-quest-deploy/`).
 
 ## Content editing
 

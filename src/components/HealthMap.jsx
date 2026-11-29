@@ -3,9 +3,10 @@ import maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { MN_OVERVIEW } from "../lib/camera.js";
 import { leadPins, tierColor } from "../lib/leads.js";
+import { publicUrl } from "../lib/publicUrl.js";
 
 const STYLE = "https://tiles.openfreemap.org/styles/dark";
-const GEO_URL = "/geo/mn-counties.json";
+const GEO_URL = publicUrl("/geo/mn-counties.json");
 
 export default function HealthMap({
   countiesByFips,
