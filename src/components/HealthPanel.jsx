@@ -1,3 +1,4 @@
+import { useState } from "react";
 import {
   countyNextLevers,
   isHopefulBand,
@@ -15,9 +16,16 @@ export default function HealthPanel({
   onSelectMuni,
   onClear,
 }) {
+  const [size, setSize] = useState("normal"); // normal | expanded
+  const sizeClass = size === "expanded" ? " health-panel--expanded" : "";
+
   if (!county) {
     return (
-      <aside className="health-panel health-panel--empty" aria-label="Election health">
+      <aside
+        className={`health-panel health-panel--empty${sizeClass}`}
+        aria-label="Election health"
+      >
+        <PanelSizeToolbar size={size} onChange={setSize} />
         <p className="health-kicker">Election health</p>
         <h2>Minnesota counties</h2>
         <p className="health-lead">
@@ -53,13 +61,16 @@ export default function HealthPanel({
 
   return (
     <aside
-      className={`health-panel${hopeful ? " health-panel--hopeful" : ""}`}
+      className={`health-panel${hopeful ? " health-panel--hopeful" : ""}${sizeClass}`}
       aria-label={`${county.name} County election health`}
     >
       <div className="health-panel-top">
-        <button type="button" className="ghost-btn" onClick={onClear}>
-          ← All counties
-        </button>
+        <div className="health-panel-top-row">
+          <button type="button" className="ghost-btn" onClick={onClear}>
+            ← All counties
+          </button>
+          <PanelSizeToolbar size={size} onChange={setSize} />
+        </div>
         <p className="health-kicker">County</p>
         <h2>{county.name}</h2>
         <HealthScore score={county.score} band={county.band} hopeful={hopeful} />
@@ -173,6 +184,35 @@ export default function HealthPanel({
         />
       ) : null}
     </aside>
+  );
+}
+
+function PanelSizeToolbar({ size, onChange }) {
+  const expanded = size === "expanded";
+  return (
+    <div className="health-panel-tools" role="group" aria-label="Panel size">
+      {expanded ? (
+        <button
+          type="button"
+          className="ghost-btn health-panel-size-btn"
+          aria-pressed="true"
+          title="Return to normal sidebar width"
+          onClick={() => onChange("normal")}
+        >
+          Collapse
+        </button>
+      ) : (
+        <button
+          type="button"
+          className="ghost-btn health-panel-size-btn"
+          aria-pressed="false"
+          title="Expand panel toward full screen"
+          onClick={() => onChange("expanded")}
+        >
+          Expand
+        </button>
+      )}
+    </div>
   );
 }
 

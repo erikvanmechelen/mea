@@ -897,7 +897,8 @@ a:hover {
   top: 3.5rem;
   right: 1rem;
   bottom: 1rem;
-  width: min(24rem, calc(100vw - 1.5rem));
+  /* ~1" wider than the original 24rem sidebar (~+100px) */
+  width: min(30.5rem, calc(100vw - 1.5rem));
   z-index: 10;
   overflow: auto;
   padding: 1rem 1.1rem 1.4rem;
@@ -906,6 +907,14 @@ a:hover {
   box-shadow: var(--glow);
   backdrop-filter: blur(10px);
   animation: health-panel-in 0.45s ease-out;
+  transition: width 0.28s ease, left 0.28s ease;
+}
+
+.health-panel--expanded {
+  left: 1rem;
+  right: 1rem;
+  width: auto;
+  max-width: none;
 }
 
 @keyframes health-panel-in {
@@ -916,6 +925,35 @@ a:hover {
 .health-panel--hopeful {
   border-color: rgba(126, 200, 160, 0.45);
   box-shadow: 0 0 28px rgba(100, 180, 140, 0.2);
+}
+
+.health-panel-tools {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.35rem;
+  margin: 0 0 0.35rem;
+}
+
+.health-panel-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.15rem;
+}
+
+.health-panel-top-row .health-panel-tools {
+  margin: 0;
+}
+
+.health-panel-size-btn {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.55rem;
+  border: 1px solid rgba(126, 240, 255, 0.35);
+  background: rgba(126, 240, 255, 0.08);
 }
 
 .health-panel h2 {
@@ -1274,5 +1312,11 @@ a:hover {
     max-height: 48vh;
     border-left: 0;
     border-right: 0;
+  }
+
+  .health-panel--expanded {
+    top: 3.25rem;
+    max-height: none;
+    height: auto;
   }
 }
