@@ -11,6 +11,8 @@ Plain JSON under `content/`. Field definitions match the Project plan
 | `stories.json` | Guided narratives (ordered chapters) |
 | `nodes.json` | Chapter beats / map nodes |
 | `media.json` | Videos, PDFs, downloads |
+| `election-health.json` | Draft health scores, bands, completed stories (from Project store builder) |
+| `sim-leads.json` | Slim SIM lead map (source: https://erik.quest/sim-lead-map-2026-10.html) |
 
 ## Editing tips
 

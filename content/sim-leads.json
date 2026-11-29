@@ -1,0 +1,1554 @@
+{
+  "sourceUrl": "https://erik.quest/sim-lead-map-2026-10.html",
+  "sourceTitle": "Selections in Minnesota: Lead Map (Edition: October 2026)",
+  "edition": "October 2026",
+  "built": "2026-10-27",
+  "leadCount": 50,
+  "tiers": [
+    {
+      "id": "proven",
+      "label": "Proven",
+      "color": "#1f6f3f"
+    },
+    {
+      "id": "documented anomaly",
+      "label": "Documented anomaly",
+      "color": "#c25e00"
+    },
+    {
+      "id": "credible lead",
+      "label": "Credible lead",
+      "color": "#6a3fb5"
+    },
+    {
+      "id": "allegation",
+      "label": "Allegation",
+      "color": "#6b7280"
+    }
+  ],
+  "tierRank": {
+    "proven": 0,
+    "documented anomaly": 1,
+    "credible lead": 2,
+    "allegation": 3
+  },
+  "leads": [
+    {
+      "id": "D01",
+      "title": "Precinct 4950 (West St. Paul W-2 P-2) 2020 post-election review: ~800+ ballots unexplained yet marked ACCEPTABLE",
+      "years": "2020",
+      "tier": "documented anomaly",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Dakota"
+      ],
+      "places": [
+        "West St. Paul"
+      ],
+      "claim": "PER certificate shows unadjusted difference 870, 7 explained, 863 unexplained, yet adjusted difference 0% and 'ACCEPTABLE'; total 1,327 vs hand count 465. Writer says >800 (absentee) ballots missing (>60%), a second closed-door review ~3 days later found it satisfactory, and Lokk",
+      "note": "Official form on its face shows 863 unexplained and 'ACCEPTABLE'; explanation (ballots later counted) is an uncorroborated official statement; no finding of wrongdoing.",
+      "sources": [
+        "https://leanpub.com/read/sim2020/leanpub-auto-chapter-six---defense",
+        "https://www.projectminnesota.com/electronic-poll-pads-sent-back/",
+        "https://www.projectminnesota.com/why-arent-we-reconciling-votes/"
+      ],
+      "next": "Full Dakota PER file for P4950: all PER worksheets, the second-review worksheet/minutes and attendee list, absentee batch/transfer logs for W-2 P-2, the reconciled final certificat"
+    },
+    {
+      "id": "D02",
+      "title": "Statewide 2020: ~700,000 accepted absentee ballots not linked to a voter in SVRS five days after state certification",
+      "years": "2020",
+      "tier": "documented anomaly",
+      "cat": "public election",
+      "party": false,
+      "statewide": true,
+      "unplaced": false,
+      "counties": [],
+      "places": [],
+      "claim": "SOS absentee data on 11/29/2020 showed ~700k (also stated as 734k) accepted absentee ballots not connected to voter history in SVRS, 5 days after 11/24 certification. Writer speculates many may not have existed; SOS reportedly called the outside analysis unreliable.",
+      "note": "Timing gap in SOS's own dataset is documentable; the inference that ballots did not exist is the writer's allegation. The gap may be explained by statutory posting windows (see legal gaps).",
+      "sources": [
+        "https://www.projectminnesota.com/judicial-interference-part-3/",
+        "https://www.projectminnesota.com/2022-mn-absentee-data-absent/",
+        "https://www.projectminnesota.com/bad-advice/"
+      ],
+      "next": "OSS: dated SVRS absentee-to-voter-history match reports for 11/24, 11/29, 12/31/2020 and the final reconciliation date per county; county 'absentee ballot board' acceptance logs vs"
+    },
+    {
+      "id": "D03",
+      "title": "County-level 2020 absentee gaps: Dakota ~154,000 and Anoka 4,537 absentee records not linked post-certification",
+      "years": "2020",
+      "tier": "documented anomaly",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Anoka",
+        "Dakota"
+      ],
+      "places": [
+        "Hastings (Dakota Co. seat)",
+        "Anoka (Anoka Co. seat)"
+      ],
+      "claim": "Writer reports 154,000 Dakota absentee records missing 5 days after certification and 4,537 missing in Anoka (117,739 absentee; '93% turnout of 7am registrations').",
+      "note": "Same dataset as D02; county attribution needs per-county snapshot.",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/cast-vote-record-cover-up-in-minnesota-c28",
+        "https://everyvoterwins.substack.com/p/minnesota-nice-in-county-election"
+      ],
+      "next": "County AB-board acceptance counts vs SVRS voter-history counts by date (Dakota, Anoka)."
+    },
+    {
+      "id": "D04",
+      "title": "2022 general: 340,203 of 657,575 accepted absentee ballots unconnected in SVRS as of Nov 23, 2022; Goodhue at 100.4%",
+      "years": "2022",
+      "tier": "documented anomaly",
+      "cat": "public election",
+      "party": false,
+      "statewide": true,
+      "unplaced": false,
+      "counties": [
+        "Goodhue"
+      ],
+      "places": [
+        "Red Wing (Goodhue Co. seat)"
+      ],
+      "claim": "Only 48% of accepted absentee ballots linked to a voter two weeks after the election; Goodhue linked more than accepted (100.4%).",
+      "note": "Goodhue >100% is a concrete, checkable anomaly; overall gap may reflect posting lag.",
+      "sources": [
+        "https://www.projectminnesota.com/2022-mn-absentee-data-absent/"
+      ],
+      "next": "Goodhue County: absentee ballot board accepted count vs SVRS voter-history count for 2022 general, with explanation for the >100% figure."
+    },
+    {
+      "id": "D05",
+      "title": "Dakota Dec 16, 2020 email: CTCL grant, Dominion, and sealing/wiping memory media after a ballot-image data request",
+      "years": "2020",
+      "tier": "credible lead",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Dakota"
+      ],
+      "places": [
+        "Hastings (Dakota Co. seat)"
+      ],
+      "claim": "Email thread discusses CTCL grant and memory media handling around the time a data-practices request for ballot images was pending; writer raises whether media were wiped/reused before preservation.",
+      "note": "Document exists per source; whether any retained record was destroyed is not shown.",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/the-mn-bidoncino-october-21-2022"
+      ],
+      "next": "Dakota: memory-media chain-of-custody and reuse/wipe logs for 2020 general; the ballot-image data request and the county's response; Dominion service tickets Nov 2020-Feb 2021."
+    },
+    {
+      "id": "D06",
+      "title": "ISD 196 (Rosemount-Apple Valley-Eagan) 2021 school board results could not be reconciled",
+      "years": "2021",
+      "tier": "credible lead",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Dakota"
+      ],
+      "places": [
+        "Apple Valley (ISD 196)"
+      ],
+      "claim": "After ~6 months SVRS, district and county data still did not reconcile; later described as a ~2,000-vote/ballot discrepancy; writer reports Lokken was unable to explain it in a closed-door meeting and later resigned.",
+      "note": "Firsthand account by writer; numbers vary (see inconsistencies).",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/dakota-county-distress-continues",
+        "https://www.projectminnesota.com/why-arent-we-reconciling-votes/",
+        "https://www.projectminnesota.com/judicial-interference-part-3/"
+      ],
+      "next": "ISD 196 canvass certificate, precinct summary statements, SVRS voter-history count for the 2021 school election, and any reconciliation memo from Dakota elections."
+    },
+    {
+      "id": "D07",
+      "title": "Chisago: Hart InterCivic update (May 2022) archived 2020 election data; CVR/ballot images unavailable",
+      "years": "2020, 2022",
+      "tier": "documented anomaly",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Chisago"
+      ],
+      "places": [
+        "Center City (Chisago Co. seat)"
+      ],
+      "claim": "In a recorded 6/24/2022 call the auditor said a vendor update archived the 2020 election so CVRs/ballot images could not be produced. Writer frames this as a possible federal retention violation ('perhaps unknowingly'); later posts call it an admission of a federal crime.",
+      "note": "Fact of archiving is on tape from an official; whether it violated 20701 (which covers records 'coming into possession' and could still exist in archive) is unadjudicated. Avoid 'crime' wording.",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/cast-vote-record-cover-up-in-minnesota",
+        "https://www.projectminnesota.com/how-one-voice-can-be-the-change/",
+        "https://everyvoterwins.substack.com/p/ignoring-hearings-and-the-voices"
+      ],
+      "next": "Chisago: Hart change order/service record for the May 2022 update; whether the archive can be restored; county's 2020 retention schedule; any notice to OSS."
+    },
+    {
+      "id": "D08",
+      "title": "Cast vote records denied or said not to exist across counties (2022 primary/2020 general)",
+      "years": "2020, 2022",
+      "tier": "documented anomaly",
+      "cat": "public election",
+      "party": false,
+      "statewide": true,
+      "unplaced": false,
+      "counties": [
+        "Carver",
+        "Fillmore",
+        "Kanabec",
+        "Morrison",
+        "Stearns",
+        "Todd",
+        "Wright"
+      ],
+      "places": [
+        "Long Prairie (Todd Co. seat)",
+        "Chaska (Carver Co. seat)",
+        "Mora (Kanabec Co. seat)",
+        "Little Falls (Morrison Co. seat)",
+        "St. Cloud (Stearns Co. seat)",
+        "Buffalo (Wright Co. seat)",
+        "Preston (Fillmore Co. seat)"
+      ],
+      "claim": "Counties gave differing answers (data 'not created', ES&S 'has no CVRs', CVR used only for write-ins); only Fillmore produced a 2020 CVR; Nathan Miller's requests to all counties for 2022 primary CVRs were declined. Writer argues CVRs are a VVSG feature since 2005.",
+      "note": "Contradictory written official responses are documented; whether denials violated Ch.13 is unadjudicated.",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/cast-vote-record-cover-up-in-minnesota",
+        "https://everyvoterwins.substack.com/p/cast-vote-record-cover-up-in-minnesota-974",
+        "https://everyvoterwins.substack.com/p/cast-vote-record-cover-up-in-minnesota-c28"
+      ],
+      "next": "Each county: ES&S/Dominion configuration report showing whether CVR export was enabled for 2020/2022; written Ch.13 denial citing the specific classification."
+    },
+    {
+      "id": "D09",
+      "title": "Sherburne 2022: Dominion D-Suite upgrade (5.5) installed <60 days before primary without notice/demonstration",
+      "years": "2022",
+      "tier": "credible lead",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Sherburne"
+      ],
+      "places": [
+        "Elk River (Sherburne Co. seat)"
+      ],
+      "claim": "Writer says the EAC treats D-Suite 5.x as a new system, so 206.58's 60-day notice and six-week public demo applied; county said it was only a software update. Petition A22-1081 (Kieffer/van Mechelen) dismissed on laches, not merits.",
+      "note": "Legal-interpretation dispute; court did not reach merits.",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/election-law-broken",
+        "https://everyvoterwins.substack.com/p/trial-on-patriots-day-in-dakota-county"
+      ],
+      "next": "Sherburne: OSS certification letter for the version used Aug 2022; contract/amendment dates; public notice records for 206.58."
+    },
+    {
+      "id": "D10",
+      "title": "Haven Township 2022 primary: board resolution to hand-tabulate blocked by county",
+      "years": "2022",
+      "tier": "documented anomaly",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Sherburne"
+      ],
+      "places": [
+        "Haven Township",
+        "Baldwin"
+      ],
+      "claim": "Township voted to hand tabulate Aug 9, 2022; county auditor/attorney forbade it, doors reportedly locked; complaint read Aug 15. Baldwin Township backed down.",
+      "note": "Official conflict documented; who had legal authority is unadjudicated.",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/county-interferes-with-haven-townships"
+      ],
+      "next": "Sherburne County Attorney written opinion to Haven; Haven resolution and minutes."
+    },
+    {
+      "id": "D11",
+      "title": "Crow Wing: county board requested SOS-assisted forensic audit (4-1); SOS declined",
+      "years": "2020-2022",
+      "tier": "documented anomaly",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Crow Wing"
+      ],
+      "places": [
+        "Brainerd (Crow Wing Co. seat)"
+      ],
+      "claim": "Motion 12/28/2021, resolution 1/4/2022 passed 4-1; SOS response called it disinformation and declined. PER later expanded from 2 to 4 precincts. Citizen canvass reported ~9% suspicious records.",
+      "note": "Request and refusal are documented; canvass findings (9%) are a credible lead needing method review.",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/motion-passed-to-request-minnesota",
+        "https://everyvoterwins.substack.com/p/steve-simon-fears-disinformation",
+        "https://everyvoterwins.substack.com/p/crow-wing-tries-to-shut-down-further"
+      ],
+      "next": "Canvass raw data and methodology; Crow Wing PER worksheets 2020/2022."
+    },
+    {
+      "id": "D12",
+      "title": "Anoka 2022 primary: absentee ballots run through tabulators before polls closed",
+      "years": "2022",
+      "tier": "credible lead",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Anoka",
+        "Lake",
+        "Wright"
+      ],
+      "places": [
+        "Anoka (Anoka Co. seat)",
+        "Buffalo (Wright Co. seat)",
+        "Two Harbors (Lake Co. seat)"
+      ],
+      "claim": "Board member complained absentee ballots were tabulated before 8pm; officials confirmed ballots were run through machines; Wright manager 'appears to admit' counting before 8pm (Mar 27, 2023).",
+      "note": "Pre-processing is legal; a violation requires that tallies were accessed/produced before 8pm.",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/the-mn-bidoncino-october-21-2022"
+      ],
+      "next": "DS450/DS850 audit logs and results-report timestamps for Anoka/Wright 2022 primary."
+    },
+    {
+      "id": "D13",
+      "title": "Anoka: USB/thumb drives from 2020 reused/overwritten for 2022",
+      "years": "2020-2022",
+      "tier": "documented anomaly",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Anoka"
+      ],
+      "places": [
+        "Anoka (Anoka Co. seat)"
+      ],
+      "claim": "County acknowledged at a Dec 2022 meeting that media were reused.",
+      "note": "Admission of reuse; whether 2020 data was retained elsewhere unknown.",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/residents-of-anoka-county-use-new"
+      ],
+      "next": "Anoka media inventory and retention/backup records for 2020 general."
+    },
+    {
+      "id": "D14",
+      "title": "Anoka 2024: 600-640+ absentee ballots arrived after 3pm Election Day; commissioner race decided by 49 votes",
+      "years": "2024",
+      "tier": "credible lead",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Anoka"
+      ],
+      "places": [
+        "Anoka (Anoka Co. seat)"
+      ],
+      "claim": "New law let ballots arrive later; >600 arrived from cities/post office; 4 races went to recount; writer calls close races 'suspicious' given modem/poll-pad connectivity.",
+      "note": "Late-arriving ballots were lawful; anomaly would be if pre-arrival tallies were known or counts don't reconcile.",
+      "sources": [
+        "https://www.projectminnesota.com/4-races-recount-anoka-county/",
+        "https://everyvoterwins.substack.com/p/remove-el-poll-pads-while-still-can",
+        "https://everyvoterwins.substack.com/p/bill-choice-to-hand-count"
+      ],
+      "next": "Anoka: count and envelopes of ballots received after 3pm by source, and race tallies before/after their inclusion."
+    },
+    {
+      "id": "D15",
+      "title": "Anoka County Oct 2024 letter warning election judges of felonies if paper rosters used",
+      "years": "2024",
+      "tier": "proven",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Anoka"
+      ],
+      "places": [
+        "Oak Grove",
+        "Ramsey (city)"
+      ],
+      "claim": "Unsigned letter to election judges warned of felonies; MN Supreme Court (9/11/2026, City of Oak Grove v. Simon, UMLC) later ordered that Oak Grove may use paper rosters. Three judges reportedly told hand counting illegal (one fired, two resigned).",
+      "note": "Court order confirms municipal choice of paper rosters (the county/SOS position did not prevail). This proves a legal point, not misconduct.",
+      "sources": [
+        "https://www.projectminnesota.com/mnsos-and-county-attorney-give-advice-about-poll-pads/",
+        "https://everyvoterwins.substack.com/p/paper-rosters-approved-by-mn-supreme",
+        "https://www.projectminnesota.com/umlc-represents-oak-grove/"
+      ],
+      "next": "Anoka: drafts and emails behind the letter, incl. OSS communications; record of the judge dismissals."
+    },
+    {
+      "id": "D16",
+      "title": "KNOWiNK electronic rosters rolled out in Anoka without county board/city votes",
+      "years": "2018-2024",
+      "tier": "credible lead",
+      "cat": "public election",
+      "party": false,
+      "statewide": true,
+      "unplaced": false,
+      "counties": [
+        "Anoka"
+      ],
+      "places": [
+        "Anoka (Anoka Co. seat)"
+      ],
+      "claim": "ACEIT reports the county board never voted and only 1 of 21 cities approved; 118-page legal memo unpublished.",
+      "note": "Needs board minutes.",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/spotting-the-trojan-horse-now-and",
+        "https://www.projectminnesota.com/paper-poll-books/"
+      ],
+      "next": "Anoka board minutes/resolutions authorizing e-rosters; city resolutions; 2021 joint powers agreement."
+    },
+    {
+      "id": "D17",
+      "title": "Anoka canvassing board 2024 ignored 7 cities' requests to add 17 precincts/down-ballot races to PER",
+      "years": "2024",
+      "tier": "documented anomaly",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Anoka"
+      ],
+      "places": [
+        "Anoka (Anoka Co. seat)"
+      ],
+      "claim": "Board raised PER from 4 to 8 precincts without discussion and did not address cities' resolutions.",
+      "note": "Documented official action; legal requirement to grant is debatable (206.89 sets a minimum).",
+      "sources": [
+        "https://www.projectminnesota.com/record-attendance-anoka-says-no-to-down-ballot/",
+        "https://www.projectminnesota.com/6-municipalities-in-anoka-county-intend-to-hand-count/"
+      ],
+      "next": "OSS guidance to Anoka re: added precincts; canvass board minutes."
+    },
+    {
+      "id": "D18",
+      "title": "Hennepin 2024 absentee ballot board: GOP judge list not exhausted before other appointments; board 4 DFL / 1 GOP per county filing",
+      "years": "2024",
+      "tier": "proven",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Hennepin"
+      ],
+      "places": [
+        "Minneapolis (Hennepin Co. seat)"
+      ],
+      "claim": "MN Supreme Court order of Oct 29, 2024 (A24-1633, Minnesota Voters Alliance and Republican Party of Minnesota v. Gelms) required Hennepin to work through the Republican judge list before appointing others, by Nov 1; the court declined to rule on party balance. County's own filing",
+      "note": "Proven only for the judge-list violation (court order). The 4 DFL / 1 GOP makeup is documented (county's own filing). The ~30-40 days unbalanced and ~200k ballots figures are allegations until rosters",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/preserve-all-election-materials",
+        "https://www.projectminnesota.com/hennepin-elections-remain-tightly-guarded-but-obviously-fraudulent/"
+      ],
+      "next": "Hennepin data request (draft in notes.md): appointment records incl. Nov 1-2 hires; daily shift rosters with each judge's declared party; signature-verification pair logs (voter da"
+    },
+    {
+      "id": "D19",
+      "title": "MN House 54A (Shakopee, Scott County) 2024: 20 absentee ballots likely discarded, 1 unexplained; margin 14-15 votes",
+      "years": "2024",
+      "tier": "proven",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Scott"
+      ],
+      "places": [
+        "Shakopee"
+      ],
+      "claim": "Court found 20 Shakopee Precinct 10 absentee ballots (accepted by the city board Oct 17, 2024) were likely discarded in their secrecy envelopes Oct 17-18; recycling already shredded. One more ballot (Precinct 12A) never explained. Final handling apparently by City Clerk Lori Hens",
+      "note": "Court findings confirm 20 ballots likely discarded and 1 unexplained, and found the loss inadvertent. Quote the court directly on outcome and intent.",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/the-deciding-21-missing-ballots-now",
+        "https://www.projectminnesota.com/open-comments-to-sos-proposed-rules/"
+      ],
+      "next": "Chapter 13 requests (draft in notes.md): Scott County (County Attorney + Elections) for any final or supplemental investigation report, interview notes, city/SOS correspondence, an"
+    },
+    {
+      "id": "D20",
+      "title": "Sherburne 2024: ICC 'test deck' results transmitted instead of actual absentee counts",
+      "years": "2024",
+      "tier": "proven",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Sherburne"
+      ],
+      "places": [
+        "Elk River (Sherburne Co. seat)"
+      ],
+      "claim": "Reporting error shifted rankings in HD14B, a school board race and Baldwin council; found in post-election audit, corrected by Nov 7; discretionary recounts at county expense.",
+      "note": "Official admission of reporting error.",
+      "sources": [
+        "https://www.projectminnesota.com/reporting-error-transcript-from-sherburne-nov-19-2024/"
+      ],
+      "next": "Sherburne incident report, ICC logs, and pre/post correction results files."
+    },
+    {
+      "id": "D21",
+      "title": "Clear Lake (Sherburne) 2024: state site showed 433 same-day registrations for a precinct with 431 pre-registered; later 66",
+      "years": "2024",
+      "tier": "documented anomaly",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Sherburne"
+      ],
+      "places": [
+        "Clear Lake"
+      ],
+      "claim": "Screenshots Nov 10-11, 2024 show EDR count drop 433->66; administrator unaware; poll pads connected via Cradlepoint routers.",
+      "note": "Screenshots of official site; could be a display/data-entry error.",
+      "sources": [
+        "https://www.projectminnesota.com/poll-pad-ghosts-in-sherburne/"
+      ],
+      "next": "SVRS EDR count for Clear Lake; KNOWiNK ePulse/poll-pad export and incident log; OSS explanation of the 11/10 figure."
+    },
+    {
+      "id": "D22",
+      "title": "Baldwin (Sherburne) 2024 city council: late ballots flipped a 10-vote loss to a 25-vote win",
+      "years": "2024",
+      "tier": "credible lead",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Sherburne"
+      ],
+      "places": [
+        "Baldwin"
+      ],
+      "claim": "Writer asks where the late ballots came from; recount paid by county.",
+      "note": "Likely linked to D20 reporting error; check before treating separately.",
+      "sources": [
+        "https://www.projectminnesota.com/ballots-found-in-baldwin/"
+      ],
+      "next": "Baldwin precinct results before/after correction and recount record."
+    },
+    {
+      "id": "D23",
+      "title": "Tabulator modems: Verizon 4G modems found active in DS200s at 2024 public accuracy tests",
+      "years": "2024",
+      "tier": "documented anomaly",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Carver",
+        "Rice",
+        "Washington"
+      ],
+      "places": [
+        "Stillwater Township",
+        "Chaska (Carver Co. seat)",
+        "Faribault (Rice Co. seat)"
+      ],
+      "claim": "PAT printouts show modems present/active; writer says 206.845 bars modems except post-close transmission; Rice County case 66-CV-22-2022 / A23-0302.",
+      "note": "Presence of modems is documented; statute permits transmission after polls close. Illegal use not shown.",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/top-7-mn-election-news-today",
+        "https://everyvoterwins.substack.com/p/mischief-with-modems-but-ipads-still",
+        "https://www.projectminnesota.com/es-s-evs-6-0-0-0/"
+      ],
+      "next": "DS200 configuration and modem/transmission logs for election day (Rice, Washington, Carver)."
+    },
+    {
+      "id": "D24",
+      "title": "Washington County: Stillwater Twp 2024 PAT 'failed' (no undervote scenario) and ISD 833 2025 test decks with duplicate counts",
+      "years": "2024-2025",
+      "tier": "documented anomaly",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Washington"
+      ],
+      "places": [
+        "Stillwater Township",
+        "Cottage Grove (ISD 833)"
+      ],
+      "claim": "Affidavit filed alleging test did not meet 206.83; county relied on Rule 8220.1050; 2024 primary run without retest; 2025 ISD 833 complaint referred to Washington County Sheriff.",
+      "note": "Test tapes and a formal complaint/referral exist; outcome unknown.",
+      "sources": [
+        "https://www.projectminnesota.com/rigged-in-washington-county/",
+        "https://www.projectminnesota.com/open-comments-to-sos-proposed-rules/"
+      ],
+      "next": "Sheriff's investigation outcome; full PAT test-deck design and tapes."
+    },
+    {
+      "id": "D25",
+      "title": "Stearns 2022: few tabulators tested, CVR not enabled, 200+ incidents; 2020 ballots disposed",
+      "years": "2020-2024",
+      "tier": "credible lead",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Stearns"
+      ],
+      "places": [
+        "St. Cloud (Stearns Co. seat)"
+      ],
+      "claim": "Only 8 of 76 tabulators reportedly tested before the 2022 primary; CVR not turned on; 200+ incident log entries; 2020 ballots disposed (legal after 22 months); CVRs for 2024 delayed until 2025.",
+      "note": "Disposal was lawful; testing count needs the PAT records.",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/stearns-county-has-disposed-ballots",
+        "https://everyvoterwins.substack.com/p/minnesota-bidoncino-oct-28-2022-a",
+        "https://www.projectminnesota.com/cast-vote-records-delayed-in-stearns-until-2025/"
+      ],
+      "next": "Stearns PAT records for 2022 primary (all tabulators) and incident log."
+    },
+    {
+      "id": "D26",
+      "title": "Benton 2024: ballot board member's hours cut during signature verification; ballot-image feature said inactive; unlabeled sample ballots",
+      "years": "2024",
+      "tier": "credible lead",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Benton"
+      ],
+      "places": [
+        "Foley (Benton Co. seat)"
+      ],
+      "claim": "Board member says staff did signature verification outside her oversight; sample ballots with timing marks lacked 'SAMPLE' until Election Day.",
+      "note": "Insider account.",
+      "sources": [
+        "https://www.projectminnesota.com/benton-certification/",
+        "https://www.projectminnesota.com/benton-county/"
+      ],
+      "next": "Benton AB board schedules and acceptance logs; tabulator configuration (image capture)."
+    },
+    {
+      "id": "D27",
+      "title": "Morrison 2022 discretionary recounts: missing judge initials; observers not allowed to challenge",
+      "years": "2022",
+      "tier": "credible lead",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Morrison"
+      ],
+      "places": [
+        "Little Falls (Morrison Co. seat)"
+      ],
+      "claim": "Writer observed; letter to editor refused.",
+      "note": "Firsthand observation.",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/a-letter-to-the-editor-of-the-morrison"
+      ],
+      "next": "Recount worksheets and ballots-without-initials counts."
+    },
+    {
+      "id": "D28",
+      "title": "Rosemount: man assaulted serving A22-1081 petition, then charged; charges dropped",
+      "years": "2022-2023",
+      "tier": "documented anomaly",
+      "cat": "related incident",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Dakota"
+      ],
+      "places": [
+        "Rosemount"
+      ],
+      "claim": "Roach charged with disorderly conduct; charges dropped 9/11/2023.",
+      "note": "Charges/dismissal on record; assault claim is the writer's account.",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/man-assaulted-by-rosemount-councilmembers",
+        "https://everyvoterwins.substack.com/p/trial-on-patriots-day-in-dakota-county"
+      ],
+      "next": "Police report and dismissal order."
+    },
+    {
+      "id": "D29",
+      "title": "Shogren Smith 2020 petition dismissed; 2021 sanctions for 'fraud on the court'",
+      "years": "2020-2024",
+      "tier": "proven",
+      "cat": "litigation",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Ramsey"
+      ],
+      "places": [
+        "St. Paul (Ramsey Co. seat; MN Supreme Court)"
+      ],
+      "claim": "Petition dismissed 12/4/2020 for failure to serve 87 counties; 3/26/2021 sanctions ($10k + $15k). Writer contends the court relied on another attorney's mistake and alleges Castro/Braun committed fraud on the court.",
+      "note": "'Proven' applies only to the court's own orders; the writer's counter-claim against the judge is an allegation.",
+      "sources": [
+        "https://www.projectminnesota.com/judicial-interference-part-3/",
+        "https://everyvoterwins.substack.com/p/daylight-in-south-dakota-while-mn",
+        "https://www.projectminnesota.com/simon-01/"
+      ],
+      "next": "Full transcript of 3/26/2021 hearing; Lawyer Board decision."
+    },
+    {
+      "id": "D30",
+      "title": "Hennepin KNOWiNK ballot-printing pilot (contract A164895 Amendment 2) and data-request responses",
+      "years": "2024-2026",
+      "tier": "documented anomaly",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Hennepin"
+      ],
+      "places": [
+        "Minneapolis (Hennepin Co. seat)"
+      ],
+      "claim": "Pilot (~$27k) not publicized; requests answered 'no responsive data' then attorney-client privilege.",
+      "note": "Records-access dispute, not evidence of tampering.",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/current-hennepin-county-data-requests",
+        "https://everyvoterwins.substack.com/p/never-responsive-data",
+        "https://www.projectminnesota.com/the-hennepin-county-electronic-poll-pad-ballot-printing-pilot-documentation/"
+      ],
+      "next": "Pilot evaluation report and OSS approval for on-demand printing."
+    },
+    {
+      "id": "D31",
+      "title": "Anoka elections manager acknowledged KNOWiNK portal gives real-time precinct-level data",
+      "years": "2025",
+      "tier": "documented anomaly",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Anoka"
+      ],
+      "places": [
+        "Anoka (Anoka Co. seat)"
+      ],
+      "claim": "At a Jan 29 meeting the manager said a KNOWiNK portal shows precinct data during Election Day.",
+      "note": "Monitoring capability is admitted; modification capability is speculation.",
+      "sources": [
+        "https://www.projectminnesota.com/admitted-knowink-portal-has-access-to-precinct-level-data/"
+      ],
+      "next": "KNOWiNK ePulse user/access logs and role permissions for Anoka."
+    },
+    {
+      "id": "D32",
+      "title": "Isanti auditor said poll pads lack internet; Chisago auditor present",
+      "years": "2025",
+      "tier": "credible lead",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Chisago",
+        "Isanti"
+      ],
+      "places": [
+        "Cambridge (Isanti Co. seat)",
+        "Center City (Chisago Co. seat)"
+      ],
+      "claim": "Writer says poll pads use cellular connections; Isanti board later voted not to buy.",
+      "note": "Statement contradiction.",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/9-minutes-on-paper-vs-electronic",
+        "https://www.projectminnesota.com/isanti-county-votes-no-on-electronic-poll-pads/",
+        "https://leanpub.com/read/sim2020/leanpub-auto-appendix-x-isanti"
+      ],
+      "next": "Isanti/Cambridge KNOWiNK contract and network configuration."
+    },
+    {
+      "id": "D33",
+      "title": "Carver 2024: two precincts reportedly told not to immediately seal ballots; PAT photography barred",
+      "years": "2024",
+      "tier": "allegation",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Carver"
+      ],
+      "places": [
+        "Chaska (Carver Co. seat)"
+      ],
+      "claim": "Writer says this violated 204C.20 subd.5; citizens not allowed to photograph PAT.",
+      "note": "No document cited.",
+      "sources": [
+        "https://www.projectminnesota.com/is-carver-perfect-2/",
+        "https://www.projectminnesota.com/why-are-hand-counts-mandated/"
+      ],
+      "next": "Carver precinct incident logs and head-judge instructions."
+    },
+    {
+      "id": "D34",
+      "title": "Guard the Ballots (209.05) observers denied in Washington County and by another auditor",
+      "years": "2024",
+      "tier": "documented anomaly",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Washington"
+      ],
+      "places": [
+        "Stillwater (Washington Co. seat)"
+      ],
+      "claim": "Requests under 209.05 to guard ballots denied.",
+      "note": "Denial documented; 209.05 applies once a contest is filed - legal question.",
+      "sources": [
+        "https://www.projectminnesota.com/guard-the-ballots-unlawfully-denied-in-washington-county/",
+        "https://www.projectminnesota.com/response-from-a-county-auditor-declining-guard-the-ballots-unlawfully/"
+      ],
+      "next": "Written denial and legal basis."
+    },
+    {
+      "id": "D35",
+      "title": "Edina 2024: ballots found unattended",
+      "years": "2024",
+      "tier": "allegation",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Hennepin"
+      ],
+      "places": [
+        "Edina"
+      ],
+      "claim": "One-line report.",
+      "note": "No detail.",
+      "sources": [
+        "https://www.projectminnesota.com/why-are-hand-counts-mandated/"
+      ],
+      "next": "Edina/Hennepin incident report."
+    },
+    {
+      "id": "D36",
+      "title": "2024 turnout claims: ~100% of VAP in Hennepin, >90% in Washington",
+      "years": "2024",
+      "tier": "allegation",
+      "cat": "statistical",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Hennepin",
+        "Washington"
+      ],
+      "places": [
+        "Minneapolis (Hennepin Co. seat)",
+        "Stillwater (Washington Co. seat)"
+      ],
+      "claim": "Writer computes turnout vs voting-age citizens.",
+      "note": "Method unclear (residency vs citizenship, denominator choice).",
+      "sources": [
+        "https://www.projectminnesota.com/unlikely-number-of-voters/",
+        "https://www.projectminnesota.com/88-voter-turnout/"
+      ],
+      "next": "Recompute with CVAP from ACS and SOS registered/voted counts."
+    },
+    {
+      "id": "D37",
+      "title": "Machines down in at least 5 cities on Election Day 2024; 2022 Minneapolis W6 P8 tabulator failed to boot",
+      "years": "2022, 2024",
+      "tier": "credible lead",
+      "cat": "public election",
+      "party": false,
+      "statewide": true,
+      "unplaced": false,
+      "counties": [
+        "Hennepin"
+      ],
+      "places": [
+        "Minneapolis"
+      ],
+      "claim": "Asks how ballots were handled and whether canvass boards were told.",
+      "note": "Equipment issues are common; outcome effect unshown.",
+      "sources": [
+        "https://www.projectminnesota.com/machines-down-in-multiple-cities-people-call-for-audits/",
+        "https://everyvoterwins.substack.com/p/hennepin-county-certifies-election"
+      ],
+      "next": "Incident logs and tabulator event logs for the affected precincts."
+    },
+    {
+      "id": "D38",
+      "title": "Big Lake (Sherburne) election-judge training: pre-registered voters described as 'verified citizens'",
+      "years": "2024",
+      "tier": "credible lead",
+      "cat": "process",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Sherburne"
+      ],
+      "places": [
+        "Big Lake"
+      ],
+      "claim": "Training claim conflicts with how registration verification works.",
+      "note": "Needs training material.",
+      "sources": [
+        "https://www.projectminnesota.com/big-lake-election-judge-sees-problems-already-with-the-voter-rolls/"
+      ],
+      "next": "Sherburne 2024 EJ training slides."
+    },
+    {
+      "id": "D39",
+      "title": "500-600 fake voter registrations submitted 2021-2022 by two paid canvassers; both pleaded guilty and were sentenced; reviewed at Oct 14, 2025 House hearing",
+      "years": "2021-2022, 2025",
+      "tier": "proven",
+      "cat": "public election",
+      "party": false,
+      "statewide": true,
+      "unplaced": false,
+      "counties": [
+        "Carver"
+      ],
+      "places": [
+        "Chaska (Carver Co. seat)"
+      ],
+      "claim": "Federal court records: Williams and Combs each pleaded guilty (Combs June 2025, Williams July 8, 2025) to conspiracy to commit voter registration fraud for filling out hundreds of registration forms with invented names, addresses and Social Security numbers in 2021-2022, which a ",
+      "note": "Proven by guilty pleas and sentences, for the fact that two people submitted fake registrations. That none reached the rolls and no ballots were cast is an official SOS statement, not a court finding.",
+      "sources": [
+        "https://www.house.mn.gov/Caucus/View/NR/51331",
+        "https://www.courtlistener.com/docket/70503708/united-states-v-williams/",
+        "https://www.courtlistener.com/docket/70501933/united-states-v-combs/"
+      ],
+      "next": "OSS response to Rep. Robbins's Oct 15, 2025 letter (exact count, list of counties, number still marked challenged in SVRS); Carver County's first referral to OSS/FBI; plea agreemen"
+    },
+    {
+      "id": "D40",
+      "title": "Itasca and Hubbard 2024 criminal cases (deceased mother's absentee; judge allowed 11 unregistered to vote)",
+      "years": "2024",
+      "tier": "credible lead",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Hubbard",
+        "Itasca"
+      ],
+      "places": [
+        "Grand Rapids (Itasca Co. seat)",
+        "Park Rapids (Hubbard Co. seat)"
+      ],
+      "claim": "Cited from AP/CBS.",
+      "note": "Charges only; outcomes not reported in sources.",
+      "sources": [
+        "https://www.projectminnesota.com/open-comments-to-sos-proposed-rules/",
+        "https://everyvoterwins.substack.com/p/there-is-talk-about-certifying-minnesota"
+      ],
+      "next": "Court dispositions."
+    },
+    {
+      "id": "D41",
+      "title": "Diane Webb-Skillings 2024 primary lost by 17 votes; opponent claimed endorsement",
+      "years": "2024",
+      "tier": "allegation",
+      "cat": "campaign",
+      "party": false,
+      "statewide": false,
+      "unplaced": true,
+      "counties": [],
+      "places": [],
+      "claim": "Complaints that opponent falsely claimed GOP endorsement.",
+      "note": "",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/whats-17-votes-between-friends"
+      ],
+      "next": "OAH 211B complaint record."
+    },
+    {
+      "id": "D42",
+      "title": "Anoka 2022: phantom voters who had moved still voted; Andover council election anomalies",
+      "years": "2022",
+      "tier": "credible lead",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Anoka"
+      ],
+      "places": [
+        "Andover"
+      ],
+      "claim": "Presented to commissioners (video).",
+      "note": "Needs named records.",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/residents-of-anoka-county-use-new"
+      ],
+      "next": "ACEIT's list matched to SVRS voter history and NCOA."
+    },
+    {
+      "id": "D43",
+      "title": "Minneapolis Konnech PollChief contract (~$586k) and removed statement",
+      "years": "2022-2023",
+      "tier": "allegation",
+      "cat": "vendor",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Hennepin"
+      ],
+      "places": [
+        "Minneapolis"
+      ],
+      "claim": "Writer questions the contract in light of Konnech's 2022 Los Angeles case and asks why the city removed its public statement.",
+      "note": "No MN misuse shown.",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/will-hennepin-county-or-minneapolis",
+        "https://everyvoterwins.substack.com/p/why-did-minneapolis-remove-its-statement"
+      ],
+      "next": "Contract and data-hosting terms."
+    },
+    {
+      "id": "D44",
+      "title": "2020 Minneapolis Ward 6 special election: Project Veritas video of Liban Mohamed (Osman) with absentee ballots; preceded by Rep. Drazkowski's \"massive voter fraud\" release (Sept 28, 2020)",
+      "years": "2020",
+      "tier": "credible lead",
+      "cat": "public election",
+      "party": false,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Hennepin"
+      ],
+      "places": [
+        "Cedar-Riverside, Minneapolis (Ward 6)"
+      ],
+      "claim": "Project Veritas released a report on about Sept 27, 2020 alleging ballot harvesting and cash for ballots by associates of Rep. Omar. Its core is a July 2020 Snapchat video in which Liban Mohamed shows what appear to be dozens of absentee ballots in his car, says he collected 300 ",
+      "note": "The video and Liban's admission that he is in it are firsthand, so ballot handling by a campaign staffer is a credible lead. Cash for votes is an allegation: no money is shown. Drazkowski's release is",
+      "sources": [
+        "https://www.house.mn.gov/Caucus/View/NR/43564",
+        "https://www.fox9.com/news/project-veritas-alleges-election-fraud-evidence-scant",
+        "https://www.startribune.com/trump-seizes-on-conservative-group-s-claim-of-fraud-in-minneapolis-election/572566832"
+      ],
+      "next": "MPD case or CAD number and closure memo for the Sept 2020 Veritas allegations; HCAO record of which agency was assigned (the mid-Dec 2020 email) and any declination; the Drazkowski"
+    },
+    {
+      "id": "D45",
+      "title": "Rule 8235.0800 limits discretionary recount scope (Lindell v. Simon, A26-1510)",
+      "years": "2026",
+      "tier": "proven",
+      "cat": "litigation",
+      "party": false,
+      "statewide": true,
+      "unplaced": false,
+      "counties": [],
+      "places": [],
+      "claim": "Court let canvassing board limit recount to requester and certified winner.",
+      "note": "Court ruling (legal outcome, not wrongdoing).",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/omission-in-decision-on-a26-1510",
+        "https://everyvoterwins.substack.com/p/204c35-subd3"
+      ],
+      "next": "Full opinion."
+    },
+    {
+      "id": "D46",
+      "title": "DOJ v. Simon voter-roll suit (filed Sept 25, 2025)",
+      "years": "2025-2026",
+      "tier": "documented anomaly",
+      "cat": "litigation",
+      "party": false,
+      "statewide": true,
+      "unplaced": false,
+      "counties": [],
+      "places": [],
+      "claim": "Simon refused to provide full SVRS; writer speculates rolls are 'dirty'.",
+      "note": "Lawsuit is fact; 'dirty rolls' is speculation.",
+      "sources": [
+        "https://www.projectminnesota.com/a-start-doj-announces-suit-vs-minnesota/"
+      ],
+      "next": "Docket filings."
+    },
+    {
+      "id": "D47",
+      "title": "Ten lawful permanent residents federally indicted (Sept 24, 2026) for voting or claiming citizenship to vote in the 2022 and 2024 generals and the Aug 2026 primary",
+      "years": "2022, 2024, 2026",
+      "tier": "documented anomaly",
+      "cat": "public election",
+      "party": false,
+      "statewide": true,
+      "unplaced": false,
+      "counties": [
+        "Isanti"
+      ],
+      "places": [
+        "Cambridge (Isanti Co. seat)"
+      ],
+      "claim": "DOJ says a federal grand jury indicted ten lawful permanent residents on Sept 24, 2026 on charges of false claim of citizenship to vote (18 U.S.C. 1015(f)) and/or voting by an alien (18 U.S.C. 611): one for Nov 8, 2022, seven for Nov 5, 2024, one for registering Oct 18, 2024, and",
+      "note": "Charged, not convicted. Indictments are court records, but every defendant is presumed innocent. No pleas or verdicts found on CourtListener (last filings mid-Oct 2026; RECAP coverage is partial). Upg",
+      "sources": [
+        "https://www.justice.gov/opa/pr/department-justice-indicts-ten-aliens-voter-fraud-minnesota",
+        "https://www.justice.gov/usao-mn/pr/federal-grand-jury-indicts-ten-foreign-nationals-voter-fraud-minnesota-elections",
+        "https://kstp.com/kstp-news/top-news/10-noncitizens-accused-of-illegally-voting-in-minnesota-elections/"
+      ],
+      "next": "Each indictment and any later plea or trial entries in 0:26-cr-00168 to -175 and 0:26-mj-00729/-730; Isanti County file for Weihmann (case number and outcome of the Oct 7 plea hear"
+    },
+    {
+      "id": "P01",
+      "title": "Otter Tail SD9 2022: delegate lists altered after caucus; 33 delegates suspended 2023",
+      "years": "2022-2025",
+      "tier": "credible lead",
+      "cat": "party",
+      "party": true,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Otter Tail"
+      ],
+      "places": [
+        "Fergus Falls (Otter Tail Co. seat)"
+      ],
+      "claim": "30-100 delegates allegedly added after 2/1/2022 caucus.",
+      "note": "Party process.",
+      "sources": [
+        "https://www.projectminnesota.com/otter-tail/",
+        "https://everyvoterwins.substack.com/p/very-few-republicans-seem-to-care"
+      ],
+      "next": "Original caucus tally sheets vs submitted lists."
+    },
+    {
+      "id": "P02",
+      "title": "MNGOP chair alleged false 202A compliance certification to SOS",
+      "years": "2023-2024",
+      "tier": "allegation",
+      "cat": "party",
+      "party": true,
+      "statewide": true,
+      "unplaced": false,
+      "counties": [],
+      "places": [],
+      "claim": "Writer calls it a likely felony.",
+      "note": "",
+      "sources": [
+        "https://www.projectminnesota.com/9-ways-to-cheat-watch-out/"
+      ],
+      "next": "Certification filed with SOS and A24-0216 record."
+    },
+    {
+      "id": "P03",
+      "title": "Morrison GOP 2022 caucus delegate list additions/omissions",
+      "years": "2022",
+      "tier": "credible lead",
+      "cat": "party",
+      "party": true,
+      "statewide": false,
+      "unplaced": false,
+      "counties": [
+        "Morrison"
+      ],
+      "places": [
+        "Little Falls (Morrison Co. seat)"
+      ],
+      "claim": "Admitted changes per source.",
+      "note": "",
+      "sources": [
+        "https://everyvoterwins.substack.com/p/very-few-republicans-seem-to-care"
+      ],
+      "next": "Caucus records."
+    }
+  ],
+  "places": {
+    "West St. Paul": {
+      "lat": 44.9161,
+      "lng": -93.1016,
+      "prec": "city",
+      "county": "Dakota"
+    },
+    "Hastings (Dakota Co. seat)": {
+      "lat": 44.7443,
+      "lng": -92.8524,
+      "prec": "county seat",
+      "county": "Dakota"
+    },
+    "Anoka (Anoka Co. seat)": {
+      "lat": 45.1977,
+      "lng": -93.3872,
+      "prec": "county seat",
+      "county": "Anoka"
+    },
+    "Red Wing (Goodhue Co. seat)": {
+      "lat": 44.5625,
+      "lng": -92.5338,
+      "prec": "county seat",
+      "county": "Goodhue"
+    },
+    "Apple Valley (ISD 196)": {
+      "lat": 44.7319,
+      "lng": -93.2177,
+      "prec": "city (school district)",
+      "county": "Dakota"
+    },
+    "Center City (Chisago Co. seat)": {
+      "lat": 45.3939,
+      "lng": -92.8166,
+      "prec": "county seat",
+      "county": "Chisago"
+    },
+    "Long Prairie (Todd Co. seat)": {
+      "lat": 45.9747,
+      "lng": -94.8653,
+      "prec": "county seat",
+      "county": "Todd"
+    },
+    "Chaska (Carver Co. seat)": {
+      "lat": 44.7894,
+      "lng": -93.6022,
+      "prec": "county seat",
+      "county": "Carver"
+    },
+    "Mora (Kanabec Co. seat)": {
+      "lat": 45.8769,
+      "lng": -93.2938,
+      "prec": "county seat",
+      "county": "Kanabec"
+    },
+    "Little Falls (Morrison Co. seat)": {
+      "lat": 45.9763,
+      "lng": -94.3625,
+      "prec": "county seat",
+      "county": "Morrison"
+    },
+    "St. Cloud (Stearns Co. seat)": {
+      "lat": 45.5608,
+      "lng": -94.1622,
+      "prec": "county seat",
+      "county": "Stearns"
+    },
+    "Buffalo (Wright Co. seat)": {
+      "lat": 45.1719,
+      "lng": -93.8747,
+      "prec": "county seat",
+      "county": "Wright"
+    },
+    "Preston (Fillmore Co. seat)": {
+      "lat": 43.6702,
+      "lng": -92.0832,
+      "prec": "county seat",
+      "county": "Fillmore"
+    },
+    "Elk River (Sherburne Co. seat)": {
+      "lat": 45.3039,
+      "lng": -93.5672,
+      "prec": "county seat",
+      "county": "Sherburne"
+    },
+    "Haven Township": {
+      "lat": 45.475,
+      "lng": -94.035,
+      "prec": "township (approx.)",
+      "county": "Sherburne"
+    },
+    "Baldwin": {
+      "lat": 45.505,
+      "lng": -93.62,
+      "prec": "township/city (approx.)",
+      "county": "Sherburne"
+    },
+    "Brainerd (Crow Wing Co. seat)": {
+      "lat": 46.358,
+      "lng": -94.2008,
+      "prec": "county seat",
+      "county": "Crow Wing"
+    },
+    "Two Harbors (Lake Co. seat)": {
+      "lat": 47.0227,
+      "lng": -91.6707,
+      "prec": "county seat",
+      "county": "Lake"
+    },
+    "Oak Grove": {
+      "lat": 45.3408,
+      "lng": -93.3266,
+      "prec": "city",
+      "county": "Anoka"
+    },
+    "Ramsey (city)": {
+      "lat": 45.2611,
+      "lng": -93.45,
+      "prec": "city",
+      "county": "Anoka"
+    },
+    "Minneapolis (Hennepin Co. seat)": {
+      "lat": 44.9778,
+      "lng": -93.265,
+      "prec": "county seat",
+      "county": "Hennepin"
+    },
+    "Shakopee": {
+      "lat": 44.798,
+      "lng": -93.5269,
+      "prec": "city (precinct named)",
+      "county": "Scott"
+    },
+    "Clear Lake": {
+      "lat": 45.4447,
+      "lng": -93.9989,
+      "prec": "city (precinct named)",
+      "county": "Sherburne"
+    },
+    "Stillwater Township": {
+      "lat": 45.095,
+      "lng": -92.845,
+      "prec": "township (approx.)",
+      "county": "Washington"
+    },
+    "Faribault (Rice Co. seat)": {
+      "lat": 44.295,
+      "lng": -93.2688,
+      "prec": "county seat",
+      "county": "Rice"
+    },
+    "Cottage Grove (ISD 833)": {
+      "lat": 44.8277,
+      "lng": -92.9438,
+      "prec": "city (school district)",
+      "county": "Washington"
+    },
+    "Foley (Benton Co. seat)": {
+      "lat": 45.6647,
+      "lng": -93.9097,
+      "prec": "county seat",
+      "county": "Benton"
+    },
+    "Rosemount": {
+      "lat": 44.7394,
+      "lng": -93.1258,
+      "prec": "city",
+      "county": "Dakota"
+    },
+    "St. Paul (Ramsey Co. seat; MN Supreme Court)": {
+      "lat": 44.9537,
+      "lng": -93.09,
+      "prec": "county seat",
+      "county": "Ramsey"
+    },
+    "Cambridge (Isanti Co. seat)": {
+      "lat": 45.5727,
+      "lng": -93.2244,
+      "prec": "county seat",
+      "county": "Isanti"
+    },
+    "Stillwater (Washington Co. seat)": {
+      "lat": 45.0564,
+      "lng": -92.806,
+      "prec": "county seat",
+      "county": "Washington"
+    },
+    "Edina": {
+      "lat": 44.8897,
+      "lng": -93.3499,
+      "prec": "city",
+      "county": "Hennepin"
+    },
+    "Minneapolis": {
+      "lat": 44.9778,
+      "lng": -93.265,
+      "prec": "city",
+      "county": "Hennepin"
+    },
+    "Big Lake": {
+      "lat": 45.3325,
+      "lng": -93.7461,
+      "prec": "city",
+      "county": "Sherburne"
+    },
+    "Grand Rapids (Itasca Co. seat)": {
+      "lat": 47.2372,
+      "lng": -93.5302,
+      "prec": "county seat",
+      "county": "Itasca"
+    },
+    "Park Rapids (Hubbard Co. seat)": {
+      "lat": 46.9222,
+      "lng": -95.0586,
+      "prec": "county seat",
+      "county": "Hubbard"
+    },
+    "Andover": {
+      "lat": 45.2333,
+      "lng": -93.2913,
+      "prec": "city",
+      "county": "Anoka"
+    },
+    "Cedar-Riverside, Minneapolis (Ward 6)": {
+      "lat": 44.9686,
+      "lng": -93.2483,
+      "prec": "neighborhood (ward named)",
+      "county": "Hennepin"
+    },
+    "Fergus Falls (Otter Tail Co. seat)": {
+      "lat": 46.283,
+      "lng": -96.0776,
+      "prec": "county seat",
+      "county": "Otter Tail"
+    }
+  },
+  "byCounty": {
+    "Dakota": [
+      "D01",
+      "D03",
+      "D05",
+      "D06",
+      "D28"
+    ],
+    "_statewide": [
+      "D02",
+      "D04",
+      "D08",
+      "D16",
+      "D37",
+      "D39",
+      "D45",
+      "D46",
+      "D47",
+      "P02"
+    ],
+    "Anoka": [
+      "D03",
+      "D12",
+      "D13",
+      "D14",
+      "D15",
+      "D16",
+      "D17",
+      "D31",
+      "D42"
+    ],
+    "Goodhue": [
+      "D04"
+    ],
+    "Chisago": [
+      "D07",
+      "D32"
+    ],
+    "Carver": [
+      "D08",
+      "D23",
+      "D33",
+      "D39"
+    ],
+    "Fillmore": [
+      "D08"
+    ],
+    "Kanabec": [
+      "D08"
+    ],
+    "Morrison": [
+      "D08",
+      "D27",
+      "P03"
+    ],
+    "Stearns": [
+      "D08",
+      "D25"
+    ],
+    "Todd": [
+      "D08"
+    ],
+    "Wright": [
+      "D08",
+      "D12"
+    ],
+    "Sherburne": [
+      "D09",
+      "D10",
+      "D20",
+      "D21",
+      "D22",
+      "D38"
+    ],
+    "Crow Wing": [
+      "D11"
+    ],
+    "Lake": [
+      "D12"
+    ],
+    "Hennepin": [
+      "D18",
+      "D30",
+      "D35",
+      "D36",
+      "D37",
+      "D43",
+      "D44"
+    ],
+    "Scott": [
+      "D19"
+    ],
+    "Rice": [
+      "D23"
+    ],
+    "Washington": [
+      "D23",
+      "D24",
+      "D34",
+      "D36"
+    ],
+    "Benton": [
+      "D26"
+    ],
+    "Ramsey": [
+      "D29"
+    ],
+    "Isanti": [
+      "D32",
+      "D47"
+    ],
+    "Hubbard": [
+      "D40"
+    ],
+    "Itasca": [
+      "D40"
+    ],
+    "Otter Tail": [
+      "P01"
+    ]
+  }
+}

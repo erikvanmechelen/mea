@@ -1,4 +1,4 @@
-/** Clear entry toggle: Map (HUD) vs plain Slideshow. */
+/** Clear entry toggle: Map (HUD) vs Slideshow vs Health choropleth. */
 export default function ViewModeToggle({ mode, onChange }) {
   return (
     <div className="view-mode-toggle" role="group" aria-label="View mode">
@@ -17,6 +17,14 @@ export default function ViewModeToggle({ mode, onChange }) {
         onClick={() => onChange("slideshow")}
       >
         Slideshow
+      </button>
+      <button
+        type="button"
+        className={mode === "health" ? "is-active" : ""}
+        aria-pressed={mode === "health"}
+        onClick={() => onChange("health")}
+      >
+        Health
       </button>
     </div>
   );

@@ -1,5 +1,7 @@
 import { useCallback, useMemo, useState } from "react";
 import { loadContent, mediaForNode } from "./lib/content.js";
+import { loadHealth, isHopefulBand } from "./lib/health.js";
+import { loadLeads } from "./lib/leads.js";
 import MapStage from "./components/MapStage.jsx";
 import HudChrome from "./components/HudChrome.jsx";
 import LeaderLine from "./components/LeaderLine.jsx";
@@ -7,13 +9,18 @@ import NodeSidebar from "./components/NodeSidebar.jsx";
 import UploadRequestForm from "./components/UploadRequestForm.jsx";
 import SlideshowView from "./components/SlideshowView.jsx";
 import ViewModeToggle from "./components/ViewModeToggle.jsx";
+import HealthMap from "./components/HealthMap.jsx";
+import HealthPanel from "./components/HealthPanel.jsx";
 
 const content = loadContent();
+const health = loadHealth();
+const leadsData = loadLeads();
 
 function readInitialMode() {
   try {
     const q = new URLSearchParams(window.location.search).get("view");
     if (q === "slideshow" || q === "slides") return "slideshow";
+    if (q === "health" || q === "choropleth") return "health";
     if (q === "map") return "map";
   } catch {
     /* ignore */
@@ -28,6 +35,8 @@ export default function App() {
   const [teaser, setTeaser] = useState(null);
   const [introToken, setIntroToken] = useState(0);
   const [introDone, setIntroDone] = useState(false);
+  const [healthFips, setHealthFips] = useState(null);
+  const [healthMuni, setHealthMuni] = useState(null);
 
   const activeNode = chapterNodes[chapterIndex] ?? null;
   const activePlace = activeNode ? placesById[activeNode.placeId] : null;
@@ -35,6 +44,9 @@ export default function App() {
     () => mediaForNode(activeNode, mediaById),
     [activeNode, mediaById],
   );
+
+  const selectedCounty = healthFips ? health.countiesByFips[healthFips] : null;
+  const healthHopeful = isHopefulBand(selectedCounty?.band) || isHopefulBand(healthMuni?.band);
 
   const goPrev = useCallback(() => {
     setChapterIndex((i) => Math.max(0, i - 1));
@@ -71,6 +83,16 @@ export default function App() {
     }
   }, []);
 
+  const onSelectCounty = useCallback((fips) => {
+    setHealthFips(fips);
+    setHealthMuni(null);
+  }, []);
+
+  const onClearCounty = useCallback(() => {
+    setHealthFips(null);
+    setHealthMuni(null);
+  }, []);
+
   function onSelectPlace(place) {
     if (place.pinStatus === "story") {
       const idx = chapterNodes.findIndex((n) => n.placeId === place.id);
@@ -81,8 +103,16 @@ export default function App() {
     setTeaser(place);
   }
 
+  const shellClass = [
+    "app-shell",
+    `app-shell--${mode}`,
+    mode === "health" && healthHopeful ? "app-shell--hopeful" : "",
+  ]
+    .filter(Boolean)
+    .join(" ");
+
   return (
-    <div className={`app-shell app-shell--${mode}`}>
+    <div className={shellClass}>
       <ViewModeToggle mode={mode} onChange={onModeChange} />
 
       {mode === "slideshow" ? (
@@ -96,6 +126,27 @@ export default function App() {
           onNext={goNext}
           onJump={goJump}
         />
+      ) : mode === "health" ? (
+        <>
+          <HealthMap
+            countiesByFips={health.countiesByFips}
+            bandById={health.bandById}
+            selectedFips={healthFips}
+            onSelectCounty={onSelectCounty}
+            hopeful={healthHopeful}
+            leadsData={leadsData}
+          />
+          <div className="hud hud--health">
+            <HealthPanel
+              health={health}
+              leadsData={leadsData}
+              county={selectedCounty}
+              selectedMuni={healthMuni}
+              onSelectMuni={setHealthMuni}
+              onClear={onClearCounty}
+            />
+          </div>
+        </>
       ) : (
         <>
           <MapStage

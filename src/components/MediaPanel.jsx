@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { publicUrl } from "../lib/publicUrl.js";
 
 function youtubeEmbed(src) {
   try {
@@ -20,16 +21,17 @@ function MediaItem({ item }) {
   const [open, setOpen] = useState(false);
   const [textBody, setTextBody] = useState(null);
   const [textErr, setTextErr] = useState(null);
-  const ready = Boolean(item.src);
+  const src = item.src ? publicUrl(item.src) : null;
+  const ready = Boolean(src);
   const embed = item.kind === "video" ? youtubeEmbed(item.src) : null;
   const isLocalText =
     item.kind === "file" && item.src?.endsWith(".txt");
-  const isPdf = item.kind === "pdf" && item.src;
+  const isPdf = item.kind === "pdf" && src;
 
   useEffect(() => {
     if (!open || !isLocalText || textBody != null || textErr) return;
     let cancelled = false;
-    fetch(item.src)
+    fetch(src)
       .then((r) => {
         if (!r.ok) throw new Error("fetch failed");
         return r.text();
@@ -43,7 +45,7 @@ function MediaItem({ item }) {
     return () => {
       cancelled = true;
     };
-  }, [open, isLocalText, item.src, textBody, textErr]);
+  }, [open, isLocalText, src, textBody, textErr]);
 
   if (!ready) {
     return (
@@ -58,7 +60,7 @@ function MediaItem({ item }) {
   return (
     <li className="media-item">
       <div className="media-item-head">
-        <a href={item.src} target="_blank" rel="noreferrer">
+        <a href={src} target="_blank" rel="noreferrer">
           [{item.kind}] {item.title}
         </a>
         {(isPdf || isLocalText || embed) && (
@@ -89,8 +91,8 @@ function MediaItem({ item }) {
 
       {open && isPdf ? (
         <div className="media-embed media-embed--pdf">
-          <iframe title={item.title} src={item.src} />
-          <a href={item.src} target="_blank" rel="noreferrer">
+          <iframe title={item.title} src={src} />
+          <a href={src} target="_blank" rel="noreferrer">
             Open PDF in new tab
           </a>
         </div>
